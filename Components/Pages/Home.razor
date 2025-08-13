@@ -1,0 +1,13 @@
+﻿@page "/"
+@using food_tracker.Views
+<h1>Hello, world!</h1>
+
+<MudButton Variant="Variant.Filled" OnClick="GoToScanner">Scam Food</MudButton>
+
+@code {
+    private void GoToScanner()
+    {
+        App.Current.MainPage.Navigation.PushAsync(new BarcodeScannerView());
+    }
+}
+
